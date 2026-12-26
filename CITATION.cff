@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use lean-ihl in teaching or research, please cite it as below.
+type: software
+title: lean-ihl
+version: 0.1.0
+date-released: 2026-12-26
+authors:
+  - family-names: Orfali
+    given-names: Kalo
+license: MIT
+repository-code: https://github.com/kaloorfali/lean-ihl
+abstract: Customary international humanitarian law mapped to the war crimes in the Rome Statute, with the gaps checked in Lean 4.
+keywords:
+  - international humanitarian law
+  - law of armed conflict
+  - war crimes
+  - Lean 4
+  - formal verification

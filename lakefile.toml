@@ -1,0 +1,6 @@
+name = "lean-ihl"
+version = "0.1.0"
+defaultTargets = ["LeanIHL"]
+
+[[lean_lib]]
+name = "LeanIHL"

@@ -1,0 +1,344 @@
+{
+  "asOf": "2026-12-09",
+  "pendingWithdrawals": [
+    {
+      "iso3": "NER",
+      "treaty": "rome-1998",
+      "effective": "2027-06-18"
+    },
+    {
+      "iso3": "BFA",
+      "treaty": "rome-1998",
+      "effective": "2027-06-24"
+    },
+    {
+      "iso3": "MLI",
+      "treaty": "rome-1998",
+      "effective": "2027-06-24"
+    },
+    {
+      "iso3": "VEN",
+      "treaty": "rome-1998",
+      "effective": "2027-07-24"
+    },
+    {
+      "iso3": "TCD",
+      "treaty": "rome-1998",
+      "effective": "2027-07-27"
+    },
+    {
+      "iso3": "NRU",
+      "treaty": "rome-1998",
+      "effective": "2027-09-23"
+    },
+    {
+      "iso3": "TJK",
+      "treaty": "rome-1998",
+      "effective": "2027-11-20"
+    }
+  ],
+  "treaties": {
+    "gc-1949": {
+      "title": "Geneva Conventions I-IV",
+      "source": "https://en.wikipedia.org/wiki/List_of_parties_to_the_Geneva_Conventions"
+    },
+    "ap1-1977": {
+      "title": "Additional Protocol I",
+      "source": "https://en.wikipedia.org/wiki/List_of_parties_to_the_Geneva_Conventions"
+    },
+    "ap1-art90": {
+      "title": "AP I Art. 90 declaration (Fact-Finding Commission)",
+      "source": "https://en.wikipedia.org/wiki/List_of_parties_to_the_Geneva_Conventions"
+    },
+    "ap2-1977": {
+      "title": "Additional Protocol II",
+      "source": "https://en.wikipedia.org/wiki/List_of_parties_to_the_Geneva_Conventions"
+    },
+    "ap3-2005": {
+      "title": "Additional Protocol III",
+      "source": "https://en.wikipedia.org/wiki/List_of_parties_to_the_Geneva_Conventions"
+    },
+    "hague-1907-iv": {
+      "title": "Hague Convention IV",
+      "source": "https://en.wikipedia.org/wiki/List_of_parties_to_the_Hague_Conventions_of_1899_and_1907"
+    },
+    "gas-1925": {
+      "title": "Geneva Gas Protocol",
+      "source": "https://en.wikipedia.org/wiki/List_of_parties_to_the_Geneva_Protocol"
+    },
+    "bwc-1972": {
+      "title": "Biological Weapons Convention",
+      "source": "https://en.wikipedia.org/wiki/List_of_parties_to_the_Biological_Weapons_Convention"
+    },
+    "enmod-1976": {
+      "title": "ENMOD Convention",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-1&chapter=26&clang=_en"
+    },
+    "ccw-1980": {
+      "title": "Convention on Certain Conventional Weapons",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-2&chapter=26&clang=_en"
+    },
+    "ccw-amend-2001": {
+      "title": "CCW Art. 1 as amended (extends to NIAC)",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-2-c&chapter=26&clang=_en"
+    },
+    "ccw-p2-1996": {
+      "title": "CCW Amended Protocol II",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-2-b&chapter=26&clang=_en"
+    },
+    "ccw-p4-1995": {
+      "title": "CCW Protocol IV",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-2-a&chapter=26&clang=_en"
+    },
+    "ccw-p5-2003": {
+      "title": "CCW Protocol V",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-2-d&chapter=26&clang=_en"
+    },
+    "cwc-1993": {
+      "title": "Chemical Weapons Convention",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-3&chapter=26&clang=_en"
+    },
+    "ottawa-1997": {
+      "title": "Anti-Personnel Mine Ban Convention",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-5&chapter=26&clang=_en"
+    },
+    "ccm-2008": {
+      "title": "Convention on Cluster Munitions",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-6&chapter=26&clang=_en"
+    },
+    "opac-2000": {
+      "title": "Optional Protocol, Children in Armed Conflict",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-11-b&chapter=4&clang=_en"
+    },
+    "att-2013": {
+      "title": "Arms Trade Treaty",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-8&chapter=26&clang=_en"
+    },
+    "tpnw-2017": {
+      "title": "Treaty on the Prohibition of Nuclear Weapons",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-9&chapter=26&clang=_en"
+    },
+    "rome-1998": {
+      "title": "Rome Statute",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en"
+    },
+    "rome-amend-2010": {
+      "title": "Rome Statute Art. 8 amendment, 2010 (poison, gas, expanding bullets in NIAC)",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10-a&chapter=18&clang=_en"
+    },
+    "rome-amend-2017-bio": {
+      "title": "Rome Statute Art. 8 amendment, 2017 (biological weapons)",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10-d&chapter=18&clang=_en"
+    },
+    "rome-amend-2017-frag": {
+      "title": "Rome Statute Art. 8 amendment, 2017 (non-detectable fragments)",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10-e&chapter=18&clang=_en"
+    },
+    "rome-amend-2017-laser": {
+      "title": "Rome Statute Art. 8 amendment, 2017 (blinding lasers)",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10-f&chapter=18&clang=_en"
+    },
+    "rome-amend-2019": {
+      "title": "Rome Statute Art. 8 amendment, 2019 (starvation in NIAC)",
+      "source": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10-g&chapter=18&clang=_en"
+    }
+  },
+  "states": [
+    {"iso3": "AFG", "name": "Afghanistan", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "AGO", "name": "Angola", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "ALB", "name": "Albania", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "AND", "name": "Andorra", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "ARE", "name": "United Arab Emirates", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "bwc-1972", "ccw-1980", "ccw-p5-2003", "cwc-1993"]},
+    {"iso3": "ARG", "name": "Argentina", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "ARM", "name": "Armenia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "cwc-1993", "opac-2000", "rome-1998"]},
+    {"iso3": "ATG", "name": "Antigua and Barbuda", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "AUS", "name": "Australia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "AUT", "name": "Austria", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "AZE", "name": "Azerbaijan", "parties": ["gc-1949", "bwc-1972", "cwc-1993", "opac-2000"]},
+    {"iso3": "BDI", "name": "Burundi", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "ccw-1980", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000"]},
+    {"iso3": "BEL", "name": "Belgium", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "BEN", "name": "Benin", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "BFA", "name": "Burkina Faso", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "BGD", "name": "Bangladesh", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017", "rome-1998"]},
+    {"iso3": "BGR", "name": "Bulgaria", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "BHR", "name": "Bahrain", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000"]},
+    {"iso3": "BHS", "name": "Bahamas", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013"]},
+    {"iso3": "BIH", "name": "Bosnia and Herzegovina", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "BLR", "name": "Belarus", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "BLZ", "name": "Belize", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "BOL", "name": "Bolivia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "tpnw-2017", "rome-1998"]},
+    {"iso3": "BRA", "name": "Brazil", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "BRB", "name": "Barbados", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "att-2013", "rome-1998"]},
+    {"iso3": "BRN", "name": "Brunei", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "BTN", "name": "Bhutan", "parties": ["gc-1949", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "BWA", "name": "Botswana", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "CAF", "name": "Central African Republic", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "CAN", "name": "Canada", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "CHE", "name": "Switzerland", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "CHL", "name": "Chile", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser"]},
+    {"iso3": "CHN", "name": "China", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000", "att-2013"]},
+    {"iso3": "CIV", "name": "Ivory Coast", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "CMR", "name": "Cameroon", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013"]},
+    {"iso3": "COD", "name": "Congo, Democratic Republic of the", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017", "rome-1998"]},
+    {"iso3": "COG", "name": "Congo, Republic of the", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "tpnw-2017", "rome-1998"]},
+    {"iso3": "COK", "name": "Cook Islands", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "tpnw-2017", "rome-1998"]},
+    {"iso3": "COL", "name": "Colombia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "COM", "name": "Comoros", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "tpnw-2017", "rome-1998"]},
+    {"iso3": "CPV", "name": "Cabo Verde", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "CRI", "name": "Costa Rica", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "CUB", "name": "Cuba", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ccm-2008", "opac-2000", "tpnw-2017"]},
+    {"iso3": "CYP", "name": "Cyprus", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "CZE", "name": "Czech Republic", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser"]},
+    {"iso3": "DEU", "name": "Germany", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "DJI", "name": "Djibouti", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ccw-1980", "cwc-1993", "ottawa-1997", "opac-2000", "rome-1998"]},
+    {"iso3": "DMA", "name": "Dominica", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "enmod-1976", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "DNK", "name": "Denmark", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "DOM", "name": "Dominican Republic", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "DZA", "name": "Algeria", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "ECU", "name": "Ecuador", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "EGY", "name": "Egypt", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "enmod-1976", "opac-2000"]},
+    {"iso3": "ERI", "name": "Eritrea", "parties": ["gc-1949", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "ESP", "name": "Spain", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "EST", "name": "Estonia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "ETH", "name": "Ethiopia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "hague-1907-iv", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "FIN", "name": "Finland", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "FJI", "name": "Fiji", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "tpnw-2017", "rome-1998"]},
+    {"iso3": "FRA", "name": "France", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "FSM", "name": "Micronesia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "opac-2000"]},
+    {"iso3": "GAB", "name": "Gabon", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "GBR", "name": "United Kingdom", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "GEO", "name": "Georgia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "GHA", "name": "Ghana", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "GIN", "name": "Guinea", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "GMB", "name": "Gambia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "GNB", "name": "Guinea-Bissau", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017"]},
+    {"iso3": "GNQ", "name": "Equatorial Guinea", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997"]},
+    {"iso3": "GRC", "name": "Greece", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "GRD", "name": "Grenada", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "GTM", "name": "Guatemala", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "GUY", "name": "Guyana", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "HND", "name": "Honduras", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "HRV", "name": "Croatia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "HTI", "name": "Haiti", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "hague-1907-iv", "cwc-1993", "ottawa-1997"]},
+    {"iso3": "HUN", "name": "Hungary", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "IDN", "name": "Indonesia", "parties": ["gc-1949", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017"]},
+    {"iso3": "IND", "name": "India", "parties": ["gc-1949", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000"]},
+    {"iso3": "IRL", "name": "Ireland", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "IRN", "name": "Iran", "parties": ["gc-1949", "gas-1925", "bwc-1972", "cwc-1993"]},
+    {"iso3": "IRQ", "name": "Iraq", "parties": ["gc-1949", "ap1-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000"]},
+    {"iso3": "ISL", "name": "Iceland", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "ISR", "name": "Israel", "parties": ["gc-1949", "ap3-2005", "gas-1925", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "opac-2000"]},
+    {"iso3": "ITA", "name": "Italy", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "JAM", "name": "Jamaica", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "tpnw-2017"]},
+    {"iso3": "JOR", "name": "Jordan", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p2-1996", "cwc-1993", "ottawa-1997", "opac-2000", "rome-1998"]},
+    {"iso3": "JPN", "name": "Japan", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "KAZ", "name": "Kazakhstan", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p4-1995", "cwc-1993", "opac-2000", "att-2013", "tpnw-2017"]},
+    {"iso3": "KEN", "name": "Kenya", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "rome-1998"]},
+    {"iso3": "KGZ", "name": "Kyrgyzstan", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "cwc-1993", "opac-2000"]},
+    {"iso3": "KHM", "name": "Cambodia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017", "rome-1998"]},
+    {"iso3": "KIR", "name": "Kiribati", "parties": ["gc-1949", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017", "rome-1998"]},
+    {"iso3": "KNA", "name": "Saint Kitts and Nevis", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "KOR", "name": "Korea, South", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p5-2003", "cwc-1993", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "KWT", "name": "Kuwait", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "LAO", "name": "Laos", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p5-2003", "cwc-1993", "ccm-2008", "opac-2000", "tpnw-2017"]},
+    {"iso3": "LBN", "name": "Lebanon", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "cwc-1993", "ottawa-1997", "ccm-2008", "att-2013"]},
+    {"iso3": "LBR", "name": "Liberia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "att-2013", "rome-1998"]},
+    {"iso3": "LBY", "name": "Libya", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "opac-2000"]},
+    {"iso3": "LCA", "name": "Saint Lucia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "LIE", "name": "Liechtenstein", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2019"]},
+    {"iso3": "LKA", "name": "Sri Lanka", "parties": ["gc-1949", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "tpnw-2017"]},
+    {"iso3": "LSO", "name": "Lesotho", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "LTU", "name": "Lithuania", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "LUX", "name": "Luxembourg", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "LVA", "name": "Latvia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "MAR", "name": "Morocco", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "opac-2000"]},
+    {"iso3": "MCO", "name": "Monaco", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p2-1996", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013"]},
+    {"iso3": "MDA", "name": "Moldova", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "MDG", "name": "Madagascar", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "MDV", "name": "Maldives", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "MEX", "name": "Mexico", "parties": ["gc-1949", "ap1-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser"]},
+    {"iso3": "MHL", "name": "Marshall Islands", "parties": ["gc-1949", "bwc-1972", "cwc-1993", "ottawa-1997", "rome-1998"]},
+    {"iso3": "MKD", "name": "North Macedonia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "MLI", "name": "Mali", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "MLT", "name": "Malta", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "MMR", "name": "Myanmar", "parties": ["gc-1949", "bwc-1972", "cwc-1993", "opac-2000"]},
+    {"iso3": "MNE", "name": "Montenegro", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "MNG", "name": "Mongolia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p4-1995", "cwc-1993", "opac-2000", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "MOZ", "name": "Mozambique", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013"]},
+    {"iso3": "MRT", "name": "Mauritania", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "att-2013"]},
+    {"iso3": "MUS", "name": "Mauritius", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "MWI", "name": "Malawi", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "MYS", "name": "Malaysia", "parties": ["gc-1949", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017"]},
+    {"iso3": "NAM", "name": "Namibia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "NER", "name": "Niger", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "NGA", "name": "Nigeria", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "NIC", "name": "Nicaragua", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "tpnw-2017"]},
+    {"iso3": "NLD", "name": "Netherlands", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "NOR", "name": "Norway", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "NPL", "name": "Nepal", "parties": ["gc-1949", "gas-1925", "bwc-1972", "cwc-1993", "opac-2000"]},
+    {"iso3": "NRU", "name": "Nauru", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "tpnw-2017", "rome-1998"]},
+    {"iso3": "NZL", "name": "New Zealand", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "OMN", "name": "Oman", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "PAK", "name": "Pakistan", "parties": ["gc-1949", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000"]},
+    {"iso3": "PAN", "name": "Panama", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "PER", "name": "Peru", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "PHL", "name": "Philippines", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017"]},
+    {"iso3": "PLW", "name": "Palau", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "att-2013", "tpnw-2017"]},
+    {"iso3": "PNG", "name": "Papua New Guinea", "parties": ["gc-1949", "gas-1925", "bwc-1972", "enmod-1976", "cwc-1993", "ottawa-1997"]},
+    {"iso3": "POL", "name": "Poland", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "PRK", "name": "Korea, North", "parties": ["gc-1949", "ap1-1977", "gas-1925", "bwc-1972", "enmod-1976"]},
+    {"iso3": "PRT", "name": "Portugal", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2019"]},
+    {"iso3": "PRY", "name": "Paraguay", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "PSE", "name": "Palestine", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "QAT", "name": "Qatar", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "ROU", "name": "Romania", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "RUS", "name": "Russia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000"]},
+    {"iso3": "RWA", "name": "Rwanda", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000"]},
+    {"iso3": "SAU", "name": "Saudi Arabia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000"]},
+    {"iso3": "SDN", "name": "Sudan", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "SEN", "name": "Senegal", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "SGP", "name": "Singapore", "parties": ["gc-1949", "ap3-2005", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p4-1995", "cwc-1993", "opac-2000"]},
+    {"iso3": "SLB", "name": "Solomon Islands", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017"]},
+    {"iso3": "SLE", "name": "Sierra Leone", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "SLV", "name": "El Salvador", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "SMR", "name": "San Marino", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "SOM", "name": "Somalia", "parties": ["gc-1949", "cwc-1993", "ottawa-1997", "ccm-2008"]},
+    {"iso3": "SRB", "name": "Serbia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "SSD", "name": "South Sudan", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "bwc-1972", "ottawa-1997", "ccm-2008", "opac-2000"]},
+    {"iso3": "STP", "name": "São Tomé and Príncipe", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "enmod-1976", "cwc-1993", "ottawa-1997", "ccm-2008", "att-2013", "tpnw-2017"]},
+    {"iso3": "SUR", "name": "Suriname", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "SVK", "name": "Slovakia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser"]},
+    {"iso3": "SVN", "name": "Slovenia", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "SWE", "name": "Sweden", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio"]},
+    {"iso3": "SWZ", "name": "Eswatini", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000"]},
+    {"iso3": "SYC", "name": "Seychelles", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "SYR", "name": "Syria", "parties": ["gc-1949", "ap1-1977", "gas-1925", "cwc-1993", "opac-2000"]},
+    {"iso3": "TCD", "name": "Chad", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "rome-1998"]},
+    {"iso3": "TGO", "name": "Togo", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013"]},
+    {"iso3": "THA", "name": "Thailand", "parties": ["gc-1949", "hague-1907-iv", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017"]},
+    {"iso3": "TJK", "name": "Tajikistan", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "rome-1998"]},
+    {"iso3": "TKM", "name": "Turkmenistan", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "ccw-1980", "ccw-p2-1996", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "TLS", "name": "East Timor", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "TON", "name": "Tonga", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "tpnw-2017"]},
+    {"iso3": "TTO", "name": "Trinidad and Tobago", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "TUN", "name": "Tunisia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "rome-1998"]},
+    {"iso3": "TUR", "name": "Turkey", "parties": ["gc-1949", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "TUV", "name": "Tuvalu", "parties": ["gc-1949", "bwc-1972", "cwc-1993", "ottawa-1997", "att-2013", "tpnw-2017"]},
+    {"iso3": "TZA", "name": "Tanzania", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000", "rome-1998"]},
+    {"iso3": "UGA", "name": "Uganda", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "ccw-1980", "cwc-1993", "ottawa-1997", "opac-2000", "rome-1998"]},
+    {"iso3": "UKR", "name": "Ukraine", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "opac-2000", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "URY", "name": "Uruguay", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "ap3-2005", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010", "rome-amend-2017-bio", "rome-amend-2017-frag", "rome-amend-2017-laser", "rome-amend-2019"]},
+    {"iso3": "USA", "name": "United States", "parties": ["gc-1949", "ap3-2005", "hague-1907-iv", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "opac-2000"]},
+    {"iso3": "UZB", "name": "Uzbekistan", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p4-1995", "cwc-1993", "opac-2000"]},
+    {"iso3": "VAT", "name": "Holy See", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "tpnw-2017"]},
+    {"iso3": "VCT", "name": "Saint Vincent and the Grenadines", "parties": ["gc-1949", "ap1-1977", "ap1-art90", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "ccw-1980", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "VEN", "name": "Venezuela", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "ccw-1980", "ccw-p2-1996", "cwc-1993", "ottawa-1997", "opac-2000", "tpnw-2017", "rome-1998"]},
+    {"iso3": "VNM", "name": "Vietnam", "parties": ["gc-1949", "ap1-1977", "gas-1925", "bwc-1972", "enmod-1976", "cwc-1993", "opac-2000", "tpnw-2017"]},
+    {"iso3": "VUT", "name": "Vanuatu", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "WSM", "name": "Samoa", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998", "rome-amend-2010"]},
+    {"iso3": "YEM", "name": "Yemen", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "gas-1925", "bwc-1972", "enmod-1976", "cwc-1993", "ottawa-1997", "opac-2000"]},
+    {"iso3": "ZAF", "name": "South Africa", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "hague-1907-iv", "gas-1925", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p4-1995", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "opac-2000", "att-2013", "tpnw-2017", "rome-1998"]},
+    {"iso3": "ZMB", "name": "Zambia", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "ccw-1980", "ccw-amend-2001", "ccw-p2-1996", "ccw-p5-2003", "cwc-1993", "ottawa-1997", "ccm-2008", "att-2013", "rome-1998"]},
+    {"iso3": "ZWE", "name": "Zimbabwe", "parties": ["gc-1949", "ap1-1977", "ap2-1977", "bwc-1972", "cwc-1993", "ottawa-1997", "opac-2000"]}
+  ]
+}
