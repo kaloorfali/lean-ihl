@@ -61,7 +61,7 @@ theorem lost_in_niac : lostInNiac = [14, 36, 37, 95, 97, 99] := by
 theorem amendment_only_iac : amendmentOnly .iac = [73, 79, 86] := by
   decide +kernel
 
-theorem amendment_only_niac : amendmentOnly .niac = [53, 54, 70, 72, 73, 74, 76, 77, 79, 86] := by
+theorem amendment_only_niac : amendmentOnly .niac = [53, 70, 72, 73, 74, 77, 79, 86] := by
   decide +kernel
 
 end LeanIHL
