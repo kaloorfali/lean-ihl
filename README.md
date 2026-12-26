@@ -8,22 +8,20 @@ The project maps the prohibitions in customary IHL to the war crimes in Art. 8(2
 
 ## What it shows
 
-Of the 71 customary rules worded as prohibitions, 24 clearly apply in non-international armed conflict but have no war crime that addresses the conduct as such. In international armed conflict the number is 15.
+Of the 71 customary rules worded as prohibitions, 16 clearly apply in non-international armed conflict but have no matching war crime. In international armed conflict the number is 10.
 
-Ten prohibitions are at least partly criminalised in international armed conflict and not at all in non-international armed conflict:
+Six prohibitions are at least partly criminalised in international armed conflict and not at all in non-international armed conflict:
 
 | Rule | Topic | Crime in international conflict |
 | --- | --- | --- |
 | 14 | Disproportionate attacks | 8(2)(b)(iv), in part |
 | 36 | Attacks on demilitarised zones | 8(2)(b)(v), in part |
 | 37 | Attacks on non-defended localities | 8(2)(b)(v) |
-| 43 | Applying the conduct-of-hostilities rules to the environment | 8(2)(b)(iv), in part |
-| 58, 59, 60 | Misuse of the white flag, the Geneva emblems and the UN emblem | 8(2)(b)(vii), in part |
 | 95 | Unpaid or abusive forced labour | 8(2)(a)(v) and (b)(xv), in part |
 | 97 | Human shields | 8(2)(b)(xxiii) |
 | 99 | Arbitrary detention | 8(2)(a)(vii), in part |
 
-Another nine prohibitions, among them starvation of civilians, are reached in non-international armed conflict only through amendments that bind States through separate ratification.
+Another ten prohibitions, among them starvation of civilians, are reached in non-international armed conflict only through amendments that bind States through separate ratification.
 
 The full lists are theorems in [LeanIHL/Gaps.lean](LeanIHL/Gaps.lean).
 
@@ -31,13 +29,13 @@ The full lists are theorems in [LeanIHL/Gaps.lean](LeanIHL/Gaps.lean).
 
 Lean proves that the tables are complete and consistent, and that the lists of gaps follow from them. It cannot prove that a legal reading is right. Whether a crime covers a rule fully, partly or not at all is a judgement, and it is recorded in [data/coverage.json](data/coverage.json) with a short note.
 
-**The readings are a first draft, prepared with AI assistance. They have not yet been reviewed rule by rule by a lawyer.** Check them against the sources before you rely on them. Corrections are very welcome.
+**The readings were prepared with AI assistance. They have not yet been reviewed rule by rule by a lawyer.** The gaps have had a second, AI-assisted check against the Rome Statute, the Elements of Crimes, the ICRC study and the *Katanga* and *Ntaganda* trial judgments. The rest of the table has not. Check the readings against the sources before you rely on them. Corrections are very welcome.
 
 The terms mean:
 
 - **covered**: a listed crime reaches the prohibited conduct, apart from the mental element and the link to the conflict that all war crimes need.
-- **partial**: a listed crime reaches only part of the conduct, for example because it requires a certain result.
-- **none**: no crime in Art. 8(2) addresses the conduct as such. A particular act may still fall under another crime.
+- **partial**: a listed crime is built on the same wrong but reaches only part of it. It may require that someone is killed, for example, or name only some weapons.
+- **none**: no crime in Art. 8(2) is built on the wrong that the rule prohibits. A particular act may still be a crime because of something more, such as who was attacked or how badly someone was treated.
 - **states-only**: the rule is addressed to States.
 
 The comparison is limited to war crimes in the Rome Statute. It does not cover crimes against humanity, grave breaches as such, other courts or national law.
@@ -81,7 +79,8 @@ To change something, edit the JSON files and run `python tools/generate.py`. See
 ## Sources
 
 - **Customary rules:** numbering, scope and subject follow Jean-Marie Henckaerts and Louise Doswald-Beck, *Customary International Humanitarian Law, Volume I: Rules* (ICRC and Cambridge University Press 2005). The labels are ours. This project is not affiliated with the ICRC.
-- **War crimes:** Rome Statute of the International Criminal Court, Art. 8(2), with the amendments of 2010, 2017 and 2019.
+- **War crimes:** Rome Statute of the International Criminal Court, Art. 8(2), with the amendments of 2010, 2017 and 2019, and the Elements of Crimes.
+- **Case law:** ICC, *Prosecutor v Katanga*, Trial Judgment, 7 March 2014, ICC-01/04-01/07-3436, para. 802, and *Prosecutor v Ntaganda*, Trial Judgment, 8 July 2019, ICC-01/04-02/06-2359, para. 921.
 - **States:** the UN Treaty Collection for most treaties. The Geneva Conventions, the Additional Protocols, Hague Convention IV, the Geneva Gas Protocol and the Biological Weapons Convention come from Wikipedia's lists of parties. Each source is linked in [states.json](data/states.json). Reservations and declarations are not included, apart from the declaration under Art. 90 of Additional Protocol I.
 
 Always check the depositary before you rely on a State's status.

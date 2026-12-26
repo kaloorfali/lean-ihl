@@ -40,7 +40,7 @@ inductive Coverage where
   | covered
   /-- A listed crime reaches only part of it. -/
   | partly
-  /-- No listed crime addresses the conduct as such. -/
+  /-- No listed crime is built on the wrong that the rule prohibits. -/
   | none
   /-- The rule is addressed to States, so no crime is expected. -/
   | statesOnly
